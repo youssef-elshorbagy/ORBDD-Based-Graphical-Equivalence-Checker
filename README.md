@@ -4,18 +4,6 @@ A Qt/C++ desktop application that determines whether two Boolean functions are l
 
 The tool takes two Boolean functions as input, parses them, builds each function's ROBDD via Shannon expansion, renders both diagrams visually, and reports whether the two functions are equivalent.
 
-## Team
-
-| Name | ID |
-|------|----|
-| Youssef Moustafa Elsayed | 22P0047 |
-| Mohamed Yasser Khallaf | 22P0245 |
-| Nour El-deen Ahmed Ali Rehab | 22P0040 |
-| Ibrahim Shaker Hammad | 22P0050 |
-| Mostafa Fouad Ahmed | 22P0077 |
-| Abdelrahman Mostafa | 22P0053 |
-| Ahmed Abbady Mohamed | 22P0308 |
-
 ## Features
 
 - **Boolean Function Parser** — interprets user-entered Boolean expressions and variable inputs.
