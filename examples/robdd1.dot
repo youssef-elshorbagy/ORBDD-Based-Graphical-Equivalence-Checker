@@ -1,0 +1,10 @@
+digraph ROBDD {
+    0 [label="0", shape=box];
+    1 [label="1", shape=box];
+    2 [label="x"];
+    3 [label="y"];
+    2 -> 0 [label="0", style=dashed];
+    2 -> 3 [label="1", color=green];
+    3 -> 0 [label="0", style=dashed];
+    3 -> 1 [label="1", color=green];
+}
